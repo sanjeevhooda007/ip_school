@@ -58,7 +58,9 @@ a { color: var(--ips-blue-light); transition: color var(--transition-fast); }
 a:hover { color: var(--ips-red); text-decoration: underline; }
 
 .container { width: min(1100px, 100% - 1.25rem); margin-inline: auto; }
-
+.abc {
+  color:#071e42
+}
 /* ============================================================
    UTILITY BAR
    ============================================================ */
